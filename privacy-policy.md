@@ -1,6 +1,6 @@
 # DOM Quiz — Privacy Policy
 
-**Last updated: 22 November 2026**
+**Last updated: 14 December 2026**
 
 DOM Quiz is a quiz game. This page describes exactly what the app stores, where it is
 stored, and how to have it deleted. It is written against what the code actually does,
@@ -22,9 +22,13 @@ An account is a **username and a password**. Nothing more is required.
 | Email address | **Optional.** Only so a forgotten password can be reset | Only if you choose to give one |
 | Password | To sign you in. Stored only as a hash, by Supabase Auth; never in readable form | Always |
 | Quiz results (topic, subcategory, language, questions answered, correct answers, date) | Your statistics screen | Each time you finish a quiz |
-| Match records (opponent, chosen topics, score, answer times) | Online matches and their results | Each online match |
+| Match records (opponent, chosen topics, score, answer times, Elo) | Online matches and their results | Each online match |
 | Presence (whether you are idle, searching or in a match, and when you were last seen) | Matchmaking, and ending matches that were abandoned | While you use online mode |
-| Reports about a question | So broken questions can be corrected | Only when you report one |
+| Friends and invite codes (other players only see usernames) | Social play | When you add a friend or open an invite |
+| Achievements / medals and daily habit (streak, reminder preferences) | Progress and daily challenge | While you play |
+| Skill progress (Junior / Mid / Senior per track) | “Learn something new” | When you finish levels |
+| Reports about a question (reason + optional note) | So broken questions can be corrected | Only when you report one |
+| Anonymous product events (app open, game start/finish, quiz drop-off, daily return) | Improve the product without ads or third-party SDKs | While analytics is enabled in Settings |
 
 If you continue as a guest, an anonymous account is created with the nickname you choose.
 It has **no email address** and is not linked to your identity in any way. If you later
@@ -33,7 +37,9 @@ turn it into a full account, it keeps the same records.
 ## What the app does not do
 
 - **No advertising, and no advertising identifiers.**
-- **No analytics or tracking SDKs.** Nothing profiles you or follows you between apps.
+- **No third-party analytics or tracking SDKs.** Product analytics are our own, on
+  Supabase, with no ad profiling and nothing that follows you between apps. You can turn
+  them off under **Settings → General**.
 - **No location, contacts, photos, microphone or camera.** The app never asks for them.
 - **Nothing is sold or shared** with anyone for marketing.
 
@@ -56,26 +62,37 @@ Both are data processors acting on instructions from DOM Quiz.
 ## How long it is kept
 
 Your account and its records are kept until you delete them. Presence and matchmaking
-rows are short-lived and cleaned up automatically within minutes. Crash reports are kept
-for 90 days by Sentry's default retention.
+rows are short-lived and cleaned up automatically within minutes. Anonymous product
+events are kept for product analysis; deleting your account clears any `user_id` link.
+Crash reports are kept for 90 days by Sentry's default retention.
 
 ## Deleting your account
 
-Open the app, go to **Profile → Edit Profile → Delete account**, and type your username
-to confirm.
+Open the app, go to **Settings → Manage account → Delete account** (or **Profile → Edit
+profile → Delete account**), and type your username to confirm.
 
-This removes your profile, your statistics, your match history, your presence and your
-password, immediately and permanently. Reports you filed about broken questions are
-kept, because the question is still broken, but the record of who filed them is erased.
+This removes your profile, statistics, match history, presence, friends, medals, habit,
+skill progress and password, immediately and permanently. Reports you filed about broken
+questions are kept, because the question is still broken, but the record of who filed
+them is erased. Product events remain with the `user_id` link cleared.
 
 Deleting cannot be undone, and an online match in progress ends when the account goes.
+
+We do not store a push notification token; daily reminders are local on the device and
+stop when you delete the account or uninstall the app.
+
+## Exporting your data
+
+From **Settings → Manage account → Export as JSON** you can download or share a copy of
+your data (profile, stats, Elo, skills, habit, friends, reports, and so on). You can also
+email the contact address below; we answer within 30 days.
 
 ## Your rights
 
 If you are in the EU or the UK, you have the right to access your data, correct it, have
-it deleted, and object to how it is handled. Deletion is built into the app, as described
-above. For anything else, write to the contact address below and you will get an answer
-within 30 days.
+it deleted, and object to how it is handled. Deletion and export are built into the app,
+as described above. For anything else, write to the contact address below and you will
+get an answer within 30 days.
 
 ## Children
 

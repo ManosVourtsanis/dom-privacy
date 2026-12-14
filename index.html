@@ -117,7 +117,7 @@
   </header>
 
   <section id="el"><h1>DOM Quiz — Πολιτική Απορρήτου</h1>
-<p><strong>Τελευταία ενημέρωση: 22 Νοεμβρίου 2026</strong></p>
+<p><strong>Τελευταία ενημέρωση: 14 Δεκεμβρίου 2026</strong></p>
 <p>Το DOM Quiz είναι ένα παιχνίδι ερωτήσεων. Αυτή η σελίδα περιγράφει ακριβώς τι αποθηκεύει η εφαρμογή, πού αποθηκεύεται, και πώς διαγράφεται. Είναι γραμμένη με βάση το τι κάνει πραγματικά ο κώδικας, όχι με βάση ένα πρότυπο.</p>
 <h2>Ποιος είναι υπεύθυνος</h2>
 <p>Το DOM Quiz είναι ανεξάρτητη εφαρμογή ενός προγραμματιστή. Για οποιαδήποτε ερώτηση σχετικά με τα δεδομένα σου, ή για να ζητήσεις διαγραφή ή εξαγωγή τους, γράψε στη διεύθυνση επικοινωνίας στο τέλος της σελίδας.</p>
@@ -129,15 +129,19 @@
 <tr><td data-label="Τι">Email</td><td data-label="Γιατί"><strong>Προαιρετικό.</strong> Μόνο για επαναφορά ξεχασμένου κωδικού</td><td data-label="Πότε">Μόνο αν το δώσεις</td></tr>
 <tr><td data-label="Τι">Κωδικός</td><td data-label="Γιατί">Για τη σύνδεσή σου. Αποθηκεύεται μόνο ως hash, από το Supabase Auth· ποτέ σε αναγνώσιμη μορφή</td><td data-label="Πότε">Πάντα</td></tr>
 <tr><td data-label="Τι">Αποτελέσματα quiz (θέμα, υποκατηγορία, γλώσσα, ερωτήσεις, σωστές, ημερομηνία)</td><td data-label="Γιατί">Η οθόνη στατιστικών σου</td><td data-label="Πότε">Σε κάθε ολοκληρωμένο quiz</td></tr>
-<tr><td data-label="Τι">Στοιχεία παιχνιδιών (αντίπαλος, θέματα, σκορ, χρόνοι απάντησης)</td><td data-label="Γιατί">Τα online παιχνίδια και τα αποτελέσματά τους</td><td data-label="Πότε">Σε κάθε online παιχνίδι</td></tr>
+<tr><td data-label="Τι">Στοιχεία παιχνιδιών (αντίπαλος, θέματα, σκορ, χρόνοι απάντησης, Elo)</td><td data-label="Γιατί">Τα online παιχνίδια και τα αποτελέσματά τους</td><td data-label="Πότε">Σε κάθε online παιχνίδι</td></tr>
 <tr><td data-label="Τι">Παρουσία (αν είσαι ανενεργός, σε αναζήτηση ή σε παιχνίδι, και πότε σε είδαμε τελευταία)</td><td data-label="Γιατί">Matchmaking, και τερματισμός εγκαταλειμμένων παιχνιδιών</td><td data-label="Πότε">Όσο χρησιμοποιείς το online</td></tr>
-<tr><td data-label="Τι">Αναφορά για ερώτηση</td><td data-label="Γιατί">Για να διορθώνονται οι λανθασμένες ερωτήσεις</td><td data-label="Πότε">Μόνο όταν αναφέρεις κάποια</td></tr>
+<tr><td data-label="Τι">Φίλοι και κωδικός πρόσκλησης (μόνο usernames προς άλλους παίκτες)</td><td data-label="Γιατί">Κοινωνικό παιχνίδι</td><td data-label="Πότε">Όταν προσθέσεις φίλο ή ανοίξεις πρόσκληση</td></tr>
+<tr><td data-label="Τι">Μετάλλια / επιτεύγματα και καθημερινή συνήθεια (streak, προτιμήσεις υπενθύμισης)</td><td data-label="Γιατί">Πρόοδος και καθημερινή πρόκληση</td><td data-label="Πότε">Όσο παίζεις</td></tr>
+<tr><td data-label="Τι">Πρόοδος δεξιοτήτων (Junior / Mid / Senior ανά θέμα)</td><td data-label="Γιατί">Η λειτουργία «Μάθε κάτι νέο»</td><td data-label="Πότε">Όταν ολοκληρώνεις επίπεδα</td></tr>
+<tr><td data-label="Τι">Αναφορά για ερώτηση (λόγος + προαιρετική σημείωση)</td><td data-label="Γιατί">Για να διορθώνονται οι λανθασμένες ερωτήσεις</td><td data-label="Πότε">Μόνο όταν αναφέρεις κάποια</td></tr>
+<tr><td data-label="Τι">Ανώνυμα γεγονότα χρήσης (άνοιγμα εφαρμογής, έναρξη/τέλος παιχνιδιού, αποχώρηση από κουίζ, επιστροφή ημέρας)</td><td data-label="Γιατί">Να βελτιώνουμε τη ροή χωρίς διαφημίσεις ή SDK τρίτων</td><td data-label="Πότε">Όσο είναι ενεργά τα αναλυτικά στις ρυθμίσεις</td></tr>
 </table>
 <p>Αν συνεχίσεις ως επισκέπτης, δημιουργείται ανώνυμος λογαριασμός με το ψευδώνυμο που διαλέγεις. <strong>Δεν έχει email</strong> και δεν συνδέεται με την ταυτότητά σου με κανέναν τρόπο. Αν αργότερα τον κάνεις κανονικό λογαριασμό, κρατά τα ίδια στοιχεία.</p>
 <h2>Τι δεν κάνει η εφαρμογή</h2>
 <ul>
 <li><strong>Καμία διαφήμιση, κανένα διαφημιστικό αναγνωριστικό.</strong></li>
-<li><strong>Κανένα analytics ή tracking SDK.</strong> Τίποτα δεν σου φτιάχνει προφίλ και δεν σε ακολουθεί μεταξύ εφαρμογών.</li>
+<li><strong>Κανένα analytics ή tracking SDK τρίτων.</strong> Τα αναλυτικά είναι δικά μας, στον Supabase, χωρίς προφίλ διαφήμισης και χωρίς να σε ακολουθούν σε άλλες εφαρμογές. Μπορείς να τα απενεργοποιήσεις από <strong>Ρυθμίσεις → Γενικές</strong>.</li>
 <li><strong>Καμία τοποθεσία, επαφές, φωτογραφίες, μικρόφωνο ή κάμερα.</strong> Δεν ζητούνται ποτέ.</li>
 <li><strong>Τίποτα δεν πωλείται και δεν κοινοποιείται</strong> σε κανέναν για σκοπούς μάρκετινγκ.</li>
 </ul>
@@ -150,13 +154,16 @@
 </ul>
 <p>Και οι δύο είναι εκτελούντες την επεξεργασία, κατ&#x27; εντολή του DOM Quiz.</p>
 <h2>Πόσο καιρό κρατούνται</h2>
-<p>Ο λογαριασμός σου και τα στοιχεία του κρατούνται μέχρι να τα διαγράψεις. Οι εγγραφές παρουσίας και matchmaking είναι βραχύβιες και καθαρίζονται αυτόματα μέσα σε λίγα λεπτά. Οι αναφορές σφαλμάτων κρατούνται 90 ημέρες, όσο η προεπιλογή του Sentry.</p>
+<p>Ο λογαριασμός σου και τα στοιχεία του κρατούνται μέχρι να τα διαγράψεις. Οι εγγραφές παρουσίας και matchmaking είναι βραχύβιες και καθαρίζονται αυτόματα μέσα σε λίγα λεπτά. Τα ανώνυμα γεγονότα χρήσης κρατούνται για ανάλυση προϊόντος· με τη διαγραφή λογαριασμού κόβεται ο σύνδεσμος με το <code>user_id</code> σου. Οι αναφορές σφαλμάτων κρατούνται 90 ημέρες, όσο η προεπιλογή του Sentry.</p>
 <h2>Διαγραφή του λογαριασμού σου</h2>
-<p>Άνοιξε την εφαρμογή, πήγαινε <strong>Προφίλ → Επεξεργασία Προφίλ → Διαγραφή λογαριασμού</strong>, και γράψε το όνομα χρήστη σου για επιβεβαίωση.</p>
-<p>Αυτό αφαιρεί το προφίλ, τα στατιστικά, το ιστορικό παιχνιδιών, την παρουσία και τον κωδικό σου, άμεσα και οριστικά. Οι αναφορές που έκανες για λανθασμένες ερωτήσεις κρατούνται, επειδή η ερώτηση εξακολουθεί να είναι λανθασμένη, αλλά η εγγραφή του ποιος τις έκανε σβήνεται.</p>
+<p>Άνοιξε την εφαρμογή, πήγαινε <strong>Ρυθμίσεις → Διαχείριση λογαριασμού → Διαγραφή λογαριασμού</strong> (ή <strong>Προφίλ → Επεξεργασία προφίλ → Διαγραφή λογαριασμού</strong>), και γράψε το όνομα χρήστη σου για επιβεβαίωση.</p>
+<p>Αυτό αφαιρεί το προφίλ, τα στατιστικά, το ιστορικό παιχνιδιών, την παρουσία, τους φίλους, τα μετάλλια, τη συνήθεια, την πρόοδο δεξιοτήτων και τον κωδικό σου, άμεσα και οριστικά. Οι αναφορές που έκανες για λανθασμένες ερωτήσεις κρατούνται, επειδή η ερώτηση εξακολουθεί να είναι λανθασμένη, αλλά η εγγραφή του ποιος τις έκανε σβήνεται. Τα γεγονότα χρήσης μένουν χωρίς σύνδεση με το <code>user_id</code> σου.</p>
 <p>Η διαγραφή δεν αναιρείται, και ένα online παιχνίδι σε εξέλιξη τερματίζεται μαζί με τον λογαριασμό.</p>
+<p>Δεν αποθηκεύουμε διακριτικό push ειδοποιήσεων· οι υπενθυμίσεις είναι τοπικές στη συσκευή και σταματούν όταν διαγράψεις τον λογαριασμό / απεγκαταστήσεις την εφαρμογή.</p>
+<h2>Εξαγωγή των δεδομένων σου</h2>
+<p>Από <strong>Ρυθμίσεις → Διαχείριση λογαριασμού → Εξαγωγή σε JSON</strong> μπορείς να κατεβάσεις / μοιραστείς αντίγραφο των δεδομένων σου (προφίλ, στατιστικά, Elo, δεξιότητες, συνήθεια, φίλοι, αναφορές κ.λπ.). Εναλλακτικά γράψε στο email επικοινωνίας· απάντηση εντός 30 ημερών.</p>
 <h2>Τα δικαιώματά σου</h2>
-<p>Αν βρίσκεσαι στην ΕΕ ή το Ηνωμένο Βασίλειο, έχεις δικαίωμα πρόσβασης στα δεδομένα σου, διόρθωσης, διαγραφής και εναντίωσης στην επεξεργασία τους. Η διαγραφή είναι ενσωματωμένη στην εφαρμογή, όπως περιγράφεται παραπάνω. Για οτιδήποτε άλλο, γράψε στη διεύθυνση παρακάτω και θα λάβεις απάντηση μέσα σε 30 ημέρες.</p>
+<p>Αν βρίσκεσαι στην ΕΕ ή το Ηνωμένο Βασίλειο, έχεις δικαίωμα πρόσβασης στα δεδομένα σου, διόρθωσης, διαγραφής και εναντίωσης στην επεξεργασία τους. Η διαγραφή και η εξαγωγή είναι ενσωματωμένες στην εφαρμογή, όπως περιγράφεται παραπάνω. Για οτιδήποτε άλλο, γράψε στη διεύθυνση παρακάτω και θα λάβεις απάντηση μέσα σε 30 ημέρες.</p>
 <h2>Παιδιά</h2>
 <p>Το DOM Quiz δεν απευθύνεται σε παιδιά κάτω των 13 ετών και δεν συλλέγει εν γνώσει του τίποτα από αυτά. Αν πιστεύεις ότι ένα παιδί έφτιαξε λογαριασμό, γράψε στη διεύθυνση παρακάτω και θα αφαιρεθεί.</p>
 <h2>Αλλαγές σε αυτήν την πολιτική</h2>
@@ -164,7 +171,7 @@
 <h2>Επικοινωνία</h2>
 <p>Γράψε στο <strong>manosvourtsanis7@gmail.com</strong> για οποιαδήποτε ερώτηση σχετικά με τα δεδομένα σου, για να ζητήσεις αντίγραφό τους, ή για να διαγραφούν.</p></section>
   <section id="en" hidden><h1>DOM Quiz — Privacy Policy</h1>
-<p><strong>Last updated: 22 November 2026</strong></p>
+<p><strong>Last updated: 14 December 2026</strong></p>
 <p>DOM Quiz is a quiz game. This page describes exactly what the app stores, where it is stored, and how to have it deleted. It is written against what the code actually does, not against what a template assumes.</p>
 <h2>Who is responsible</h2>
 <p>DOM Quiz is an independent app made by one developer. For any question about your data, or to ask for it to be deleted or exported, write to the contact address at the bottom of this page.</p>
@@ -176,15 +183,19 @@
 <tr><td data-label="What">Email address</td><td data-label="Why"><strong>Optional.</strong> Only so a forgotten password can be reset</td><td data-label="When">Only if you choose to give one</td></tr>
 <tr><td data-label="What">Password</td><td data-label="Why">To sign you in. Stored only as a hash, by Supabase Auth; never in readable form</td><td data-label="When">Always</td></tr>
 <tr><td data-label="What">Quiz results (topic, subcategory, language, questions answered, correct answers, date)</td><td data-label="Why">Your statistics screen</td><td data-label="When">Each time you finish a quiz</td></tr>
-<tr><td data-label="What">Match records (opponent, chosen topics, score, answer times)</td><td data-label="Why">Online matches and their results</td><td data-label="When">Each online match</td></tr>
+<tr><td data-label="What">Match records (opponent, chosen topics, score, answer times, Elo)</td><td data-label="Why">Online matches and their results</td><td data-label="When">Each online match</td></tr>
 <tr><td data-label="What">Presence (whether you are idle, searching or in a match, and when you were last seen)</td><td data-label="Why">Matchmaking, and ending matches that were abandoned</td><td data-label="When">While you use online mode</td></tr>
-<tr><td data-label="What">Reports about a question</td><td data-label="Why">So broken questions can be corrected</td><td data-label="When">Only when you report one</td></tr>
+<tr><td data-label="What">Friends and invite codes (other players only see usernames)</td><td data-label="Why">Social play</td><td data-label="When">When you add a friend or open an invite</td></tr>
+<tr><td data-label="What">Achievements / medals and daily habit (streak, reminder preferences)</td><td data-label="Why">Progress and daily challenge</td><td data-label="When">While you play</td></tr>
+<tr><td data-label="What">Skill progress (Junior / Mid / Senior per track)</td><td data-label="Why">“Learn something new”</td><td data-label="When">When you finish levels</td></tr>
+<tr><td data-label="What">Reports about a question (reason + optional note)</td><td data-label="Why">So broken questions can be corrected</td><td data-label="When">Only when you report one</td></tr>
+<tr><td data-label="What">Anonymous product events (app open, game start/finish, quiz drop-off, daily return)</td><td data-label="Why">Improve the product without ads or third-party SDKs</td><td data-label="When">While analytics is enabled in Settings</td></tr>
 </table>
 <p>If you continue as a guest, an anonymous account is created with the nickname you choose. It has <strong>no email address</strong> and is not linked to your identity in any way. If you later turn it into a full account, it keeps the same records.</p>
 <h2>What the app does not do</h2>
 <ul>
 <li><strong>No advertising, and no advertising identifiers.</strong></li>
-<li><strong>No analytics or tracking SDKs.</strong> Nothing profiles you or follows you between apps.</li>
+<li><strong>No third-party analytics or tracking SDKs.</strong> Product analytics are our own, on Supabase, with no ad profiling and nothing that follows you between apps. You can turn them off under <strong>Settings → General</strong>.</li>
 <li><strong>No location, contacts, photos, microphone or camera.</strong> The app never asks for them.</li>
 <li><strong>Nothing is sold or shared</strong> with anyone for marketing.</li>
 </ul>
@@ -197,13 +208,16 @@
 </ul>
 <p>Both are data processors acting on instructions from DOM Quiz.</p>
 <h2>How long it is kept</h2>
-<p>Your account and its records are kept until you delete them. Presence and matchmaking rows are short-lived and cleaned up automatically within minutes. Crash reports are kept for 90 days by Sentry&#x27;s default retention.</p>
+<p>Your account and its records are kept until you delete them. Presence and matchmaking rows are short-lived and cleaned up automatically within minutes. Anonymous product events are kept for product analysis; deleting your account clears any <code>user_id</code> link. Crash reports are kept for 90 days by Sentry&#x27;s default retention.</p>
 <h2>Deleting your account</h2>
-<p>Open the app, go to <strong>Profile → Edit Profile → Delete account</strong>, and type your username to confirm.</p>
-<p>This removes your profile, your statistics, your match history, your presence and your password, immediately and permanently. Reports you filed about broken questions are kept, because the question is still broken, but the record of who filed them is erased.</p>
+<p>Open the app, go to <strong>Settings → Manage account → Delete account</strong> (or <strong>Profile → Edit profile → Delete account</strong>), and type your username to confirm.</p>
+<p>This removes your profile, statistics, match history, presence, friends, medals, habit, skill progress and password, immediately and permanently. Reports you filed about broken questions are kept, because the question is still broken, but the record of who filed them is erased. Product events remain with the <code>user_id</code> link cleared.</p>
 <p>Deleting cannot be undone, and an online match in progress ends when the account goes.</p>
+<p>We do not store a push notification token; daily reminders are local on the device and stop when you delete the account or uninstall the app.</p>
+<h2>Exporting your data</h2>
+<p>From <strong>Settings → Manage account → Export as JSON</strong> you can download or share a copy of your data (profile, stats, Elo, skills, habit, friends, reports, and so on). You can also email the contact address below; we answer within 30 days.</p>
 <h2>Your rights</h2>
-<p>If you are in the EU or the UK, you have the right to access your data, correct it, have it deleted, and object to how it is handled. Deletion is built into the app, as described above. For anything else, write to the contact address below and you will get an answer within 30 days.</p>
+<p>If you are in the EU or the UK, you have the right to access your data, correct it, have it deleted, and object to how it is handled. Deletion and export are built into the app, as described above. For anything else, write to the contact address below and you will get an answer within 30 days.</p>
 <h2>Children</h2>
 <p>DOM Quiz is not directed at children under 13 and does not knowingly collect anything from them. If you believe a child has made an account, write to the address below and it will be removed.</p>
 <h2>Changes to this policy</h2>
