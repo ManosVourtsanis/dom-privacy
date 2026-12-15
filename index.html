@@ -117,33 +117,40 @@
   </header>
 
   <section id="el"><h1>DOM Quiz — Πολιτική Απορρήτου</h1>
-<p><strong>Τελευταία ενημέρωση: 14 Δεκεμβρίου 2026</strong></p>
+<p><strong>Τελευταία ενημέρωση: 15 Δεκεμβρίου 2026</strong></p>
 <p>Το DOM Quiz είναι ένα παιχνίδι ερωτήσεων. Αυτή η σελίδα περιγράφει ακριβώς τι αποθηκεύει η εφαρμογή, πού αποθηκεύεται, και πώς διαγράφεται. Είναι γραμμένη με βάση το τι κάνει πραγματικά ο κώδικας, όχι με βάση ένα πρότυπο.</p>
 <h2>Ποιος είναι υπεύθυνος</h2>
 <p>Το DOM Quiz είναι ανεξάρτητη εφαρμογή ενός προγραμματιστή. Για οποιαδήποτε ερώτηση σχετικά με τα δεδομένα σου, ή για να ζητήσεις διαγραφή ή εξαγωγή τους, γράψε στη διεύθυνση επικοινωνίας στο τέλος της σελίδας.</p>
 <h2>Τι αποθηκεύει η εφαρμογή για εσένα</h2>
-<p>Ένας λογαριασμός είναι <strong>ένα όνομα χρήστη και ένας κωδικός</strong>. Τίποτε άλλο δεν απαιτείται.</p>
+<p>Ένας λογαριασμός είναι <strong>ένα όνομα χρήστη και ένας κωδικός</strong>. Τίποτε άλλο δεν απαιτείται. Δεν ζητάμε τηλέφωνο. Σε αυτή την έκδοση δεν υπάρχει σύνδεση με Google, Apple ή άλλο κοινωνικό λογαριασμό.</p>
 <table>
 <tr><th>Τι</th><th>Γιατί</th><th>Πότε</th></tr>
 <tr><td data-label="Τι">Όνομα χρήστη</td><td data-label="Γιατί">Για να βλέπουν οι άλλοι παίκτες με ποιον παίζουν</td><td data-label="Πότε">Πάντα</td></tr>
 <tr><td data-label="Τι">Email</td><td data-label="Γιατί"><strong>Προαιρετικό.</strong> Μόνο για επαναφορά ξεχασμένου κωδικού</td><td data-label="Πότε">Μόνο αν το δώσεις</td></tr>
 <tr><td data-label="Τι">Κωδικός</td><td data-label="Γιατί">Για τη σύνδεσή σου. Αποθηκεύεται μόνο ως hash, από το Supabase Auth· ποτέ σε αναγνώσιμη μορφή</td><td data-label="Πότε">Πάντα</td></tr>
+<tr><td data-label="Τι">Αποδοχή όρων / πολιτικής (έκδοση + χρόνος)</td><td data-label="Γιατί">Να φαίνεται ότι αποδέχτηκες πριν δημιουργηθεί ο λογαριασμός</td><td data-label="Πότε">Στην εγγραφή, στον επισκέπτη ή στην αναβάθμιση</td></tr>
 <tr><td data-label="Τι">Αποτελέσματα quiz (θέμα, υποκατηγορία, γλώσσα, ερωτήσεις, σωστές, ημερομηνία)</td><td data-label="Γιατί">Η οθόνη στατιστικών σου</td><td data-label="Πότε">Σε κάθε ολοκληρωμένο quiz</td></tr>
-<tr><td data-label="Τι">Στοιχεία παιχνιδιών (αντίπαλος, θέματα, σκορ, χρόνοι απάντησης, Elo)</td><td data-label="Γιατί">Τα online παιχνίδια και τα αποτελέσματά τους</td><td data-label="Πότε">Σε κάθε online παιχνίδι</td></tr>
+<tr><td data-label="Τι">Στοιχεία παιχνιδιών Κόντρας (αντίπαλος, θέματα, σκορ, χρόνοι απάντησης, Elo όπου ισχύει)</td><td data-label="Γιατί">Ζωντανή, ασύγχρονη και bot Κόντρα· αποτελέσματα και κατάταξη</td><td data-label="Πότε">Σε κάθε σχετικό παιχνίδι</td></tr>
 <tr><td data-label="Τι">Παρουσία (αν είσαι ανενεργός, σε αναζήτηση ή σε παιχνίδι, και πότε σε είδαμε τελευταία)</td><td data-label="Γιατί">Matchmaking, και τερματισμός εγκαταλειμμένων παιχνιδιών</td><td data-label="Πότε">Όσο χρησιμοποιείς το online</td></tr>
+<tr><td data-label="Τι">Προτίμηση culture (<code>GR</code> / <code>WORLD</code>)</td><td data-label="Γιατί">Γλώσσα ερωτήσεων και με ποιον σε ταιριάζει το matchmaking</td><td data-label="Πότε">Όταν διαλέγεις γλώσσα στις ρυθμίσεις</td></tr>
 <tr><td data-label="Τι">Φίλοι και κωδικός πρόσκλησης (μόνο usernames προς άλλους παίκτες)</td><td data-label="Γιατί">Κοινωνικό παιχνίδι</td><td data-label="Πότε">Όταν προσθέσεις φίλο ή ανοίξεις πρόσκληση</td></tr>
 <tr><td data-label="Τι">Μετάλλια / επιτεύγματα και καθημερινή συνήθεια (streak, προτιμήσεις υπενθύμισης)</td><td data-label="Γιατί">Πρόοδος και καθημερινή πρόκληση</td><td data-label="Πότε">Όσο παίζεις</td></tr>
 <tr><td data-label="Τι">Πρόοδος δεξιοτήτων (Junior / Mid / Senior ανά θέμα)</td><td data-label="Γιατί">Η λειτουργία «Μάθε κάτι νέο»</td><td data-label="Πότε">Όταν ολοκληρώνεις επίπεδα</td></tr>
 <tr><td data-label="Τι">Αναφορά για ερώτηση (λόγος + προαιρετική σημείωση)</td><td data-label="Γιατί">Για να διορθώνονται οι λανθασμένες ερωτήσεις</td><td data-label="Πότε">Μόνο όταν αναφέρεις κάποια</td></tr>
 <tr><td data-label="Τι">Ανώνυμα γεγονότα χρήσης (άνοιγμα εφαρμογής, έναρξη/τέλος παιχνιδιού, αποχώρηση από κουίζ, επιστροφή ημέρας)</td><td data-label="Γιατί">Να βελτιώνουμε τη ροή χωρίς διαφημίσεις ή SDK τρίτων</td><td data-label="Πότε">Όσο είναι ενεργά τα αναλυτικά στις ρυθμίσεις</td></tr>
+<tr><td data-label="Τι">Σήματα δίκαιου παιχνιδιού (χρόνοι παράδοσης/απάντησης· σημαίες υποψίας για έλεγχο)</td><td data-label="Γιατί">Να μειώνονται απάτες στην Κόντρα χωρίς αυτόματο αποκλεισμό από τη σημαία μόνη της</td><td data-label="Πότε">Σε online / ασύγχρονη / bot Κόντρα</td></tr>
+<tr><td data-label="Τι">In-app ειδοποιήσεις κόντρας (μέσα στην εφαρμογή)</td><td data-label="Γιατί">Να βλέπεις αποτελέσματα / προκλήσεις</td><td data-label="Πότε">Όταν παίζεις Κόντρα</td></tr>
 </table>
-<p>Αν συνεχίσεις ως επισκέπτης, δημιουργείται ανώνυμος λογαριασμός με το ψευδώνυμο που διαλέγεις. <strong>Δεν έχει email</strong> και δεν συνδέεται με την ταυτότητά σου με κανέναν τρόπο. Αν αργότερα τον κάνεις κανονικό λογαριασμό, κρατά τα ίδια στοιχεία.</p>
+<p>Αν συνεχίσεις ως επισκέπτης, δημιουργείται ανώνυμος λογαριασμός με το ψευδώνυμο που διαλέγεις. <strong>Δεν έχει email</strong> και δεν συνδέεται με την ταυτότητά σου με κανέναν τρόπο. Αν αργότερα τον κάνεις κανονικό λογαριασμό, κρατά τα ίδια στοιχεία. Η <strong>online Κόντρα</strong> απαιτεί κανονικό λογαριασμό.</p>
+<p>Το <strong>Elo</strong> ενημερώνεται μόνο σε αγώνες με ανθρώπινο αντίπαλο (ζωντανή ή ασύγχρονη Κόντρα). Το επίσημο Bot <strong>δεν</strong> αλλάζει Elo.</p>
 <h2>Τι δεν κάνει η εφαρμογή</h2>
 <ul>
 <li><strong>Καμία διαφήμιση, κανένα διαφημιστικό αναγνωριστικό.</strong></li>
+<li><strong>Καμία αγορά εντός εφαρμογής και καμία πληρωμή</strong> σε αυτή την έκδοση.</li>
 <li><strong>Κανένα analytics ή tracking SDK τρίτων.</strong> Τα αναλυτικά είναι δικά μας, στον Supabase, χωρίς προφίλ διαφήμισης και χωρίς να σε ακολουθούν σε άλλες εφαρμογές. Μπορείς να τα απενεργοποιήσεις από <strong>Ρυθμίσεις → Γενικές</strong>.</li>
 <li><strong>Καμία τοποθεσία, επαφές, φωτογραφίες, μικρόφωνο ή κάμερα.</strong> Δεν ζητούνται ποτέ.</li>
 <li><strong>Τίποτα δεν πωλείται και δεν κοινοποιείται</strong> σε κανέναν για σκοπούς μάρκετινγκ.</li>
+<li><strong>Δεν αποθηκεύουμε διακριτικό push</strong> (FCM/APNs). Η ημερήσια υπενθύμιση είναι <strong>τοπική</strong> στη συσκευή σου και μόνο αν την ενεργοποιήσεις.</li>
 </ul>
 <h2>Αναφορές σφαλμάτων</h2>
 <p>Όταν η εφαρμογή συναντήσει απρόσμενο σφάλμα, στέλνει αναφορά στο Sentry για να διορθωθεί. Οι αναφορές είναι ρυθμισμένες να μην μεταφέρουν προσωπικά στοιχεία: η επιλογή που θα επισύναπτε στοιχεία χρήστη είναι απενεργοποιημένη, και τα δικά μας μηνύματα καταγραφής εξαιρούνται σκόπιμα, επειδή μπορούν να αναφέρουν όνομα χρήστη. Μια αναφορά περιέχει το σφάλμα, το σημείο του κώδικα όπου συνέβη, και το μοντέλο συσκευής με την έκδοση του λειτουργικού.</p>
@@ -151,15 +158,16 @@
 <ul>
 <li><strong>Βάση δεδομένων και λογαριασμοί:</strong> Supabase, στην ΕΕ (Φρανκφούρτη, <code>eu-central-1</code>).</li>
 <li><strong>Αναφορές σφαλμάτων:</strong> Sentry, στην ΕΕ (Γερμανία).</li>
+<li><strong>Διανομή εφαρμογής:</strong> Apple (App Store / TestFlight) και Expo/EAS για builds· δεν βλέπουν το περιεχόμενο της βάσης παικτών μας.</li>
 </ul>
-<p>Και οι δύο είναι εκτελούντες την επεξεργασία, κατ&#x27; εντολή του DOM Quiz.</p>
+<p>Οι παραπάνω πάροχοι ενεργούν ως εκτελούντες την επεξεργασία ή ως πλατφόρμες διανομής, κατ&#x27; εντολή ή στο πλαίσιο της διανομής του DOM Quiz.</p>
 <h2>Πόσο καιρό κρατούνται</h2>
-<p>Ο λογαριασμός σου και τα στοιχεία του κρατούνται μέχρι να τα διαγράψεις. Οι εγγραφές παρουσίας και matchmaking είναι βραχύβιες και καθαρίζονται αυτόματα μέσα σε λίγα λεπτά. Τα ανώνυμα γεγονότα χρήσης κρατούνται για ανάλυση προϊόντος· με τη διαγραφή λογαριασμού κόβεται ο σύνδεσμος με το <code>user_id</code> σου. Οι αναφορές σφαλμάτων κρατούνται 90 ημέρες, όσο η προεπιλογή του Sentry.</p>
+<p>Ο λογαριασμός σου και τα στοιχεία του κρατούνται μέχρι να τα διαγράψεις. Οι εγγραφές παρουσίας και matchmaking είναι βραχύβιες και καθαρίζονται αυτόματα μέσα σε λίγα λεπτά. Τα ανώνυμα γεγονότα χρήσης κρατούνται για ανάλυση προϊόντος· με τη διαγραφή λογαριασμού κόβεται ο σύνδεσμος με το <code>user_id</code> σου. Οι σημαίες anti-cheat ακολουθούν τον λογαριασμό (διαγράφονται μαζί του). Οι αναφορές σφαλμάτων κρατούνται 90 ημέρες, όσο η προεπιλογή του Sentry.</p>
 <h2>Διαγραφή του λογαριασμού σου</h2>
 <p>Άνοιξε την εφαρμογή, πήγαινε <strong>Ρυθμίσεις → Διαχείριση λογαριασμού → Διαγραφή λογαριασμού</strong> (ή <strong>Προφίλ → Επεξεργασία προφίλ → Διαγραφή λογαριασμού</strong>), και γράψε το όνομα χρήστη σου για επιβεβαίωση.</p>
 <p>Αυτό αφαιρεί το προφίλ, τα στατιστικά, το ιστορικό παιχνιδιών, την παρουσία, τους φίλους, τα μετάλλια, τη συνήθεια, την πρόοδο δεξιοτήτων και τον κωδικό σου, άμεσα και οριστικά. Οι αναφορές που έκανες για λανθασμένες ερωτήσεις κρατούνται, επειδή η ερώτηση εξακολουθεί να είναι λανθασμένη, αλλά η εγγραφή του ποιος τις έκανε σβήνεται. Τα γεγονότα χρήσης μένουν χωρίς σύνδεση με το <code>user_id</code> σου.</p>
 <p>Η διαγραφή δεν αναιρείται, και ένα online παιχνίδι σε εξέλιξη τερματίζεται μαζί με τον λογαριασμό.</p>
-<p>Δεν αποθηκεύουμε διακριτικό push ειδοποιήσεων· οι υπενθυμίσεις είναι τοπικές στη συσκευή και σταματούν όταν διαγράψεις τον λογαριασμό / απεγκαταστήσεις την εφαρμογή.</p>
+<p>Οι τοπικές υπενθυμίσεις σταματούν όταν διαγράψεις τον λογαριασμό ή απεγκαταστήσεις την εφαρμογή.</p>
 <h2>Εξαγωγή των δεδομένων σου</h2>
 <p>Από <strong>Ρυθμίσεις → Διαχείριση λογαριασμού → Εξαγωγή σε JSON</strong> μπορείς να κατεβάσεις / μοιραστείς αντίγραφο των δεδομένων σου (προφίλ, στατιστικά, Elo, δεξιότητες, συνήθεια, φίλοι, αναφορές κ.λπ.). Εναλλακτικά γράψε στο email επικοινωνίας· απάντηση εντός 30 ημερών.</p>
 <h2>Τα δικαιώματά σου</h2>
@@ -171,33 +179,40 @@
 <h2>Επικοινωνία</h2>
 <p>Γράψε στο <strong>manosvourtsanis7@gmail.com</strong> για οποιαδήποτε ερώτηση σχετικά με τα δεδομένα σου, για να ζητήσεις αντίγραφό τους, ή για να διαγραφούν.</p></section>
   <section id="en" hidden><h1>DOM Quiz — Privacy Policy</h1>
-<p><strong>Last updated: 14 December 2026</strong></p>
+<p><strong>Last updated: 15 December 2026</strong></p>
 <p>DOM Quiz is a quiz game. This page describes exactly what the app stores, where it is stored, and how to have it deleted. It is written against what the code actually does, not against what a template assumes.</p>
 <h2>Who is responsible</h2>
 <p>DOM Quiz is an independent app made by one developer. For any question about your data, or to ask for it to be deleted or exported, write to the contact address at the bottom of this page.</p>
 <h2>What the app stores about you</h2>
-<p>An account is a <strong>username and a password</strong>. Nothing more is required.</p>
+<p>An account is a <strong>username and a password</strong>. Nothing more is required. We do not ask for a phone number. This build has no Google, Apple, or other social sign-in.</p>
 <table>
 <tr><th>What</th><th>Why</th><th>When</th></tr>
 <tr><td data-label="What">Username</td><td data-label="Why">So other players can see who they are playing</td><td data-label="When">Always</td></tr>
 <tr><td data-label="What">Email address</td><td data-label="Why"><strong>Optional.</strong> Only so a forgotten password can be reset</td><td data-label="When">Only if you choose to give one</td></tr>
 <tr><td data-label="What">Password</td><td data-label="Why">To sign you in. Stored only as a hash, by Supabase Auth; never in readable form</td><td data-label="When">Always</td></tr>
+<tr><td data-label="What">Terms / privacy acceptance (version + timestamp)</td><td data-label="Why">To record that you accepted before the account was created</td><td data-label="When">At signup, guest start, or guest upgrade</td></tr>
 <tr><td data-label="What">Quiz results (topic, subcategory, language, questions answered, correct answers, date)</td><td data-label="Why">Your statistics screen</td><td data-label="When">Each time you finish a quiz</td></tr>
-<tr><td data-label="What">Match records (opponent, chosen topics, score, answer times, Elo)</td><td data-label="Why">Online matches and their results</td><td data-label="When">Each online match</td></tr>
+<tr><td data-label="What">Κόντρα match records (opponent, topics, score, answer times, Elo where it applies)</td><td data-label="Why">Live, async, and bot Κόντρα matches and rankings</td><td data-label="When">Each related match</td></tr>
 <tr><td data-label="What">Presence (whether you are idle, searching or in a match, and when you were last seen)</td><td data-label="Why">Matchmaking, and ending matches that were abandoned</td><td data-label="When">While you use online mode</td></tr>
+<tr><td data-label="What">Culture preference (<code>GR</code> / <code>WORLD</code>)</td><td data-label="Why">Question language and who you are matched with</td><td data-label="When">When you choose a language in Settings</td></tr>
 <tr><td data-label="What">Friends and invite codes (other players only see usernames)</td><td data-label="Why">Social play</td><td data-label="When">When you add a friend or open an invite</td></tr>
 <tr><td data-label="What">Achievements / medals and daily habit (streak, reminder preferences)</td><td data-label="Why">Progress and daily challenge</td><td data-label="When">While you play</td></tr>
 <tr><td data-label="What">Skill progress (Junior / Mid / Senior per track)</td><td data-label="Why">“Learn something new”</td><td data-label="When">When you finish levels</td></tr>
 <tr><td data-label="What">Reports about a question (reason + optional note)</td><td data-label="Why">So broken questions can be corrected</td><td data-label="When">Only when you report one</td></tr>
 <tr><td data-label="What">Anonymous product events (app open, game start/finish, quiz drop-off, daily return)</td><td data-label="Why">Improve the product without ads or third-party SDKs</td><td data-label="When">While analytics is enabled in Settings</td></tr>
+<tr><td data-label="What">Fair-play signals (delivery/answer timing; suspicion flags for review)</td><td data-label="Why">Reduce cheating in Κόντρα without auto-banning from a flag alone</td><td data-label="When">During live / async / bot Κόντρα</td></tr>
+<tr><td data-label="What">In-app Κόντρα notifications (inside the app only)</td><td data-label="Why">Match results and challenges</td><td data-label="When">When you play Κόντρα</td></tr>
 </table>
-<p>If you continue as a guest, an anonymous account is created with the nickname you choose. It has <strong>no email address</strong> and is not linked to your identity in any way. If you later turn it into a full account, it keeps the same records.</p>
+<p>If you continue as a guest, an anonymous account is created with the nickname you choose. It has <strong>no email address</strong> and is not linked to your identity in any way. If you later turn it into a full account, it keeps the same records. <strong>Online Κόντρα</strong> needs a full account.</p>
+<p><strong>Elo</strong> updates only for matches against a human (live or async Κόντρα). The official Bot does <strong>not</strong> change Elo.</p>
 <h2>What the app does not do</h2>
 <ul>
 <li><strong>No advertising, and no advertising identifiers.</strong></li>
+<li><strong>No in-app purchases and no payments</strong> in this build.</li>
 <li><strong>No third-party analytics or tracking SDKs.</strong> Product analytics are our own, on Supabase, with no ad profiling and nothing that follows you between apps. You can turn them off under <strong>Settings → General</strong>.</li>
 <li><strong>No location, contacts, photos, microphone or camera.</strong> The app never asks for them.</li>
 <li><strong>Nothing is sold or shared</strong> with anyone for marketing.</li>
+<li><strong>We do not store a push notification token</strong> (FCM/APNs). The daily reminder is a <strong>local</strong> device notification, and only if you turn it on.</li>
 </ul>
 <h2>Crash reports</h2>
 <p>When the app hits an unexpected error it sends a crash report to Sentry so the bug can be fixed. These reports are configured not to carry personal information: the option that would attach user details is switched off, and the app&#x27;s own log messages are deliberately excluded from them, because those can mention a username. A report contains the error, where in the code it happened, and the device model and operating system version.</p>
@@ -205,15 +220,16 @@
 <ul>
 <li><strong>Database and accounts:</strong> Supabase, in the EU (Frankfurt, <code>eu-central-1</code>).</li>
 <li><strong>Crash reports:</strong> Sentry, in the EU (Germany).</li>
+<li><strong>App distribution:</strong> Apple (App Store / TestFlight) and Expo/EAS for builds; they do not see the contents of our player database.</li>
 </ul>
-<p>Both are data processors acting on instructions from DOM Quiz.</p>
+<p>Those providers act as data processors or distribution platforms for DOM Quiz.</p>
 <h2>How long it is kept</h2>
-<p>Your account and its records are kept until you delete them. Presence and matchmaking rows are short-lived and cleaned up automatically within minutes. Anonymous product events are kept for product analysis; deleting your account clears any <code>user_id</code> link. Crash reports are kept for 90 days by Sentry&#x27;s default retention.</p>
+<p>Your account and its records are kept until you delete them. Presence and matchmaking rows are short-lived and cleaned up automatically within minutes. Anonymous product events are kept for product analysis; deleting your account clears any <code>user_id</code> link. Anti-cheat flags follow the account (they are deleted with it). Crash reports are kept for 90 days by Sentry&#x27;s default retention.</p>
 <h2>Deleting your account</h2>
 <p>Open the app, go to <strong>Settings → Manage account → Delete account</strong> (or <strong>Profile → Edit profile → Delete account</strong>), and type your username to confirm.</p>
 <p>This removes your profile, statistics, match history, presence, friends, medals, habit, skill progress and password, immediately and permanently. Reports you filed about broken questions are kept, because the question is still broken, but the record of who filed them is erased. Product events remain with the <code>user_id</code> link cleared.</p>
 <p>Deleting cannot be undone, and an online match in progress ends when the account goes.</p>
-<p>We do not store a push notification token; daily reminders are local on the device and stop when you delete the account or uninstall the app.</p>
+<p>Local reminders stop when you delete the account or uninstall the app.</p>
 <h2>Exporting your data</h2>
 <p>From <strong>Settings → Manage account → Export as JSON</strong> you can download or share a copy of your data (profile, stats, Elo, skills, habit, friends, reports, and so on). You can also email the contact address below; we answer within 30 days.</p>
 <h2>Your rights</h2>
